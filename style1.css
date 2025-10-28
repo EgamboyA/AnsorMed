@@ -1,0 +1,28 @@
+body{
+    background-color: yellow;
+}
+.style {
+    width: 600px;
+    height: 700px;
+    margin-left: 700px;
+    border: 2px solid black;
+    background-color: brown;
+    border-radius: 10px;
+    margin-top: 175px;
+}
+.style img{
+    width: 600px;
+}
+.style h1{
+    text-align: center;
+}
+.style p{
+    font-size: 30px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.btn{
+    background-color: blue;
+    color: white;
+    border-radius: 7px;
+}
